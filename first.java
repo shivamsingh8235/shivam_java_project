@@ -31,7 +31,7 @@ class BankAccount {
     }
 }
 
-public class project {
+public class first {
     public static void main(String[] args) {
         BankAccount acc = new BankAccount(1000.0);
 
